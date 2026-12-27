@@ -1,0 +1,51 @@
+name: Feature or change
+description: Something you want to be able to do, or work that has to be done
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Say what you want and why, in your own words. How it is built is decided later. Leave out what you do not know.
+
+        This repository supports the DWM3001C, the DWM3001CDK and the DW3110 for Embassy. Another chip, module, board or framework needs an issue that the owner agreed to first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What can someone not do, or put up with, today?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Proposed outcome
+      description: What is different for them once it is done?
+    validations:
+      required: true
+  - type: dropdown
+    id: crates
+    attributes:
+      label: Crates it touches
+      multiple: true
+      options:
+        - dw3110
+        - dwm3001c
+        - dwm3001cdk
+        - uwb-session
+        - Examples
+        - CI, scripts or docs
+        - Not sure
+  - type: textarea
+    id: affected
+    attributes:
+      label: Affected users and systems
+      description: Who notices it, and what does it touch? Say if it changes a public API, transmit power or keys.
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: What must it keep to, and what is ruled out?
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open questions
+      description: What has nobody answered yet?

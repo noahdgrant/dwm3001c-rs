@@ -44,7 +44,7 @@ jobs:
             printf 'workspace=false\nble=false\n' >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          neither='^(\.claude/settings\.json|\.github/(CODEOWNERS|scripts/check-conventions\.sh|workflows/(closes-issue|one-commit|pr-title|release-please)\.yml)|\.nightshift/(check|nightshift\.toml)|docs/.*\.md|\.gitignore|\.release-please-manifest\.json|release-please-config\.json|(AGENTS|CHANGELOG|CLAUDE|README|REVIEW)\.md|LICENSE)$'
+          neither='^(\.claude/settings\.json|\.github/(CODEOWNERS|pull_request_template\.md|ISSUE_TEMPLATE/(bug|config|feature)\.yml|scripts/check-conventions\.sh|workflows/(closes-issue|one-commit|pr-title|release-please)\.yml)|\.nightshift/(check|nightshift\.toml)|docs/.*\.md|\.gitignore|\.release-please-manifest\.json|release-please-config\.json|(AGENTS|CHANGELOG|CLAUDE|README|REVIEW)\.md|LICENSE)$'
           only_ble='^dwm3001cdk/examples/ble/'
           only_workspace='^(Cargo\.lock|(dw3110|dwm3001c|dwm3001cdk)/(LICENSE|README\.md)|uwb-session/(Cargo\.toml|LICENSE|(PROTOCOL|README)\.md|src/.*)|dw3110/tests/.*|dwm3001c(dk)?/examples/[^/]*\.rs)$'
           both='^(\.cargo/config\.toml|\.github/workflows/ci\.yml|scripts/check\.sh|Cargo\.toml|(dw3110|dwm3001c|dwm3001cdk)/(Cargo\.toml|src/.*)|dwm3001c/(build\.rs|memory\.x|examples/common/.*))$'
