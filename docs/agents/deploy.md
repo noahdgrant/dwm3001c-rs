@@ -43,13 +43,13 @@ There is no way back. A version on crates.io cannot be deleted or replaced, and 
 
 ## Guarded commands
 
-A session runs none of these, as the page says above. A hook of `ns` stops one that is about to run by mistake: the harness asks first, and only the owner may say yes. Where nobody can be asked, the command is refused. The hook knows a command by its text alone, so it does not see one that a script or another tool runs, nor every other spelling of it. This page forbids those just the same.
+A session runs none of these, as the page says above. A hook of `ns` stops one that is about to run by mistake: the harness asks first, and only the owner may say yes. Where nobody can be asked, the command is refused. The hook knows a command by its text alone, and of other tools only one that merges a pull request, so it does not see what a script or another tool runs, nor every other spelling of a command. This page forbids those just the same.
 
 One to a line: how the command starts, with `*` for any text, or `merge: <branch>` for merging the pull request of a branch. Some harmless commands are asked about too:
 
 - `cargo publish --dry-run`. To see what a crate would hold, use `cargo package`.
 - A `git tag` that only reads, when it names a whole version or a pattern with two dots: `git tag -v v0.2.0`, `git tag --contains v0.2.0`, `git tag --list 'v0.2.*'`. `git tag` and `git tag --list 'v*'` are free.
-- `gh pr merge --auto`, for any pull request. Written as `gh pr merge <number> --squash`, only the merge of the release pull request is asked about.
+- `gh pr merge --auto`, for any pull request. Written as `gh pr merge <number> --squash`, the hook can look the pull request up. It then asks only about the release and a change to a file with an owner, and refuses one whose checks have not passed.
 
 ```guarded
 # Merging the release pull request
