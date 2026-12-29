@@ -16,4 +16,4 @@
 - **Checks of these three**: `Conventional Commit title`, `Closes an issue` and `One commit`, a workflow each.
 - **Releases**: only the owner releases. Never merge the pull request of release-please, `chore(main): release …`: that publishes the crates to crates.io, which cannot be undone. `docs/agents/deploy.md` says more.
 - **Project pages**: `docs/agents/` says what the repository is built with and how to run it.
-- **Stages**: a change goes from intent to spec, plan, build, verify and review. Each stage has a skill, `ns-sdlc-<stage>`, and a small change can start at build.
+- **Stages**: a change goes from intent to spec, plan, build, review and ship. Each stage has a skill, `ns-sdlc-<stage>`, and a small change can start at build. Load `ns-sdlc-ship` before you open or merge a change request (a pull request).
